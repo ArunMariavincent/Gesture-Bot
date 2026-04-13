@@ -1,0 +1,116 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+
+WorldInfo {
+  title "GestureBot Pro"
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0.21997002932760804 -0.5404093551029602 0.812139714036208 1.446726955332765
+  position -0.708802055994159 -2.7925107275825907 -2.3768252465592505
+}
+Background {
+  skyColor [
+    0.02 0.02 0.08
+  ]
+}
+DirectionalLight {
+  ambientIntensity 0.6
+  direction -1 -2 -1
+  intensity 2.5
+}
+PointLight {
+  attenuation 0 0 1
+  color 0 0.8 1
+  intensity 3
+  location 1 2 1
+}
+DEF FLOOR Solid {
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.08 0.08 0.12
+        roughness 0.9
+        metalness 0.1
+      }
+      geometry Plane {
+        size 5 5
+      }
+    }
+  ]
+  name "floor"
+  locked TRUE
+}
+DEF UR5E UR5e {
+  hidden position_0_0 -1.8077913077713773e-05
+  hidden rotation_1 0 0 -1 1.8077903047682395e-05
+  hidden position_1_0 -1.5699824743844948
+  hidden linearVelocity_1 -4.96802055020768e-06 4.213695134073616e-07 4.444569297984397e-09
+  hidden angularVelocity_1 -1.8156721287647317e-07 -1.0030097310041504e-07 -0.00018056347113742184
+  hidden rotation_2 0 1 0 0.0008135256151913146
+  hidden position_2_0 1.570017492199001
+  hidden linearVelocity_2 2.416322284270242e-05 8.890925719216876e-07 -2.540991575439189e-08
+  hidden angularVelocity_2 -3.603006071051364e-07 -1.962477734037894e-07 -0.00018037730141648938
+  hidden rotation_3 0 1 0 1.570017492199001
+  hidden position_3_0 -1.569998366844395
+  hidden linearVelocity_3 3.932884591294498e-07 -2.566026302216576e-05 5.0645509759966214e-08
+  hidden angularVelocity_3 -3.5718093985436936e-07 -1.9525799493794927e-07 -0.0001801824837983457
+  hidden rotation_4 0 1 0 0.0007976331559900968
+  hidden position_4_0 -1.5700000001743692
+  hidden linearVelocity_4 2.317466206497647e-05 -6.893268269487025e-05 5.266416339393224e-08
+  hidden angularVelocity_4 -3.5407433224781864e-07 -1.9442157913677255e-07 -0.0001801491408185979
+  hidden rotation_5 0 0 -1 1.5700000001743692
+  hidden position_5_0 2.1649838867094318e-10
+  hidden linearVelocity_5 2.3121204478640005e-05 -8.67449956939412e-05 7.185474402869107e-08
+  hidden angularVelocity_5 -3.5100327310959105e-07 -1.9356717223498014e-07 -0.00018012872260632433
+  hidden linearVelocity_6 2.3133162204329866e-05 -8.67148949329422e-05 7.178743774397114e-08
+  hidden angularVelocity_6 -3.4788422756766205e-07 -1.927324941024912e-07 -0.00018013123650866399
+  controller "gesture_controller"
+}
+DEF CUBE1 Solid {
+  translation 0.5 0 -21840.080137601224
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.2 0.1
+        roughness 0.3
+        metalness 0.7
+      }
+      geometry Box {
+        size 0.08 0.08 0.08
+      }
+    }
+  ]
+  name "cube1"
+  boundingObject Box {
+    size 0.08 0.08 0.08
+  }
+  physics Physics {
+    density 500
+  }
+  linearVelocity 0 0 -654.5232000000643
+}
+DEF CUBE2 Solid {
+  translation -0.4 0.3 -21840.080137601224
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.8 0.3
+        roughness 0.3
+        metalness 0.7
+      }
+      geometry Box {
+        size 0.08 0.08 0.08
+      }
+    }
+  ]
+  name "cube2"
+  boundingObject Box {
+    size 0.08 0.08 0.08
+  }
+  physics Physics {
+    density 500
+  }
+  linearVelocity 0 0 -654.5232000000643
+}
